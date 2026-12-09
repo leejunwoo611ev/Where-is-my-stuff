@@ -1,0 +1,6 @@
+{
+  "name": "분실물 관리 및 보관 기한 계산기",
+  "description": "분실물 등록, 반환 상태 관리, 보관 기한 경과일 및 이관 대상 여부를 계산하는 단일 HTML 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
